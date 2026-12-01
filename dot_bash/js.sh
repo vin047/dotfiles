@@ -1,4 +1,4 @@
-# using volta to manage JS tooling
-export VOLTA_HOME=/usr/local/js/volta    # cache/work directory
-export PATH="$VOLTA_HOME/bin:$PATH"
+# using bun to manage JS tooling
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
 
